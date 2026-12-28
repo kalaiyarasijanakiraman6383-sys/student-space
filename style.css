@@ -1,0 +1,170 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f5f1ff;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* WELCOME HEADER */
+header {
+    background: linear-gradient(135deg, #7654c8, #a78bfa);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(80, 50, 130, 0.15);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* MAIN CONTAINER */
+main {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* ALL SECTIONS */
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(80, 50, 130, 0.08);
+}
+
+section h2 {
+    color: #7046bd;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+/* ADD TASK FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: 600;
+    color: #51436d;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8ccef;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #faf8ff;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #805ad5;
+    box-shadow: 0 0 5px rgba(128, 90, 213, 0.2);
+}
+
+/* ADD TASK BUTTON */
+button {
+    background: #805ad5;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6039a5;
+    transform: translateY(-2px);
+}
+
+/* MY TASKS */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f5f0ff;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-left: 5px solid #9671db;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* TASK PROGRESS */
+progress {
+    width: 100%;
+    height: 18px;
+    margin-top: 15px;
+    accent-color: #805ad5;
+}
+
+/* DAILY MOTIVATION */
+section:last-child {
+    background: linear-gradient(135deg, #eee6ff, #f8f3ff);
+    text-align: center;
+}
+
+section:last-child p {
+    color: #65518a;
+    margin-bottom: 10px;
+}
+
+section:last-child h3 {
+    color: #7046bd;
+    font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #76668e;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+}

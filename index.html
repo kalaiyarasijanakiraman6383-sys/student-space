@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Student Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Smarter Student Life</h1>
+        <p>Your Space to Plan, Prioritize and Progress!</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>The Student Space</h2>
+            <p>Welcome to your personal productivity dashboard!</p>
+            <p>Organize your day, manage your responsibilities
+            and achieve your academic goals.</p>
+        </section>
+
+        <section>
+            <h2>Add a New Task</h2>
+
+            <form>
+                <label for="task">Task Name:</label>
+                <input type="text" id="task"
+                    placeholder="Enter your task">
+
+                <br><br>
+
+                <label for="deadline">Deadline:</label>
+                <input type="date" id="deadline">
+
+                <br><br>
+
+                <label for="priority">Priority:</label>
+                <select id="priority">
+                    <option>High</option>
+                    <option>Medium</option>
+                    <option>Low</option>
+                </select>
+
+                <br><br>
+
+                <label for="category">Category:</label>
+                <select id="category">
+                    <option>Assignment</option>
+                    <option>Homework</option>
+                    <option>Project</option>
+                    <option>Exam Preparation</option>
+                    <option>Personal Development</option>
+                </select>
+
+                <br><br>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Tasks</h2>
+
+            <ul>
+                <li>Complete HTML and CSS Practice</li>
+                <li>Prepare for Internal Assessment</li>
+                <li>Work on Mini Project Development</li>
+                <li>Revise Today's Classroom Notes</li>
+                <li>Complete Pending Assignments</li>
+                <li>Practice Coding for 30 Minutes</li>
+                <li>Learn One New Programming Concept</li>
+                <li>Organize Tomorrow's Study Schedule</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>My Task Progress</h2>
+
+            <p>Total Tasks: 8</p>
+            <p>Pending Tasks: 8</p>
+            <p>Completed Tasks: 0</p>
+
+            <progress value="0" max="8"></progress>
+
+        </section>
+
+        <section>
+            <h2>Daily Motivation</h2>
+
+            <p>Small Steps Every Day Create Big Achievements!</p>
+
+            <h3>Stay Focused. Keep Growing. Make It Happen!</h3>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>The Student Space © 2026</p>
+        <p>Your Goals, Your Journey, Your Success.</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
